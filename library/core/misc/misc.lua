@@ -243,7 +243,7 @@ function core.serialize(table) end
 ---@nodiscard
 ---@param string string
 ---@param safe boolean?
----@return core.Serializable
+---@return core.Serializable, string? errmsg
 function core.deserialize(string, safe) end
 
 -- ------------------------------- compression ------------------------------ --
