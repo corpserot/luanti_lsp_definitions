@@ -77,7 +77,6 @@ function core.get_inventory(location) end
 --[[
 WIPDOC
 ]]
----@nodiscard
 ---@param name string
 ---@param callbacks core.DetachedInventoryCallbacks
 ---@param player_name string?
